@@ -21,11 +21,8 @@ Welcome to my project portfolio! I enjoy working with data, building analytical 
 ## Projects
 
 **Lead Management Automation**| Automated lead validation, CRM storage, and email confirmations | n8n, Google Sheets, Gmail |
-
 **Dispatch Intelligence System**| Analytics platform for dispatch performance, delay analysis, and forecasting | Python, Flask, SQL, XGBoost, LightGBM |
-
 **Sales Dashboard**| Sales dashboard covering major KPIs and trends | Power BI, DAX, Deneb, HTML Content |
-
 **PumpGuardX**| AI-powered predictive maintenance solution for industrial pumps | Python, Machine Learning, Streamlit |
 
 ## Education
@@ -34,4 +31,4 @@ University of Engineering and Technology (UET), Lahore
 June 2026 | CGPA: 3.74/4.00
 
 ## Connect With Me
-- [LinkedIn](https://www.linkedin.com/in/zainab-awais04/)
+- [LinkedIn](https://www.linkedin.com/in/zainab-awais04/) 

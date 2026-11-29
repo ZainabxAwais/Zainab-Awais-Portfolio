@@ -2,7 +2,7 @@
 
 **Business Information Technology Graduate | Data Analytics | Business Intelligence | Machine Learning | AI Automation**
 
-Welcome to my project portfolio! I enjoy working with data, building analytical solutions, developing dashboards, and exploring how technology can improve business processes.
+Welcome to my project portfolio! I am a fresh graduate strengthening my skills in data science and automation. I enjoy working with data, building analytical solutions, developing dashboards, and exploring how technology can improve business processes.
 
 ## Areas of Interest
 - Data Analytics & Business Intelligence

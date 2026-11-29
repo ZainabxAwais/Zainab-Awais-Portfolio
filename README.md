@@ -1,4 +1,4 @@
-# Hi, I'm Zainab Awais
+# Hi, I'm Zainab 
 
 **Business Information Technology Graduate | Data Analytics | Business Intelligence | Machine Learning | AI Automation**
 

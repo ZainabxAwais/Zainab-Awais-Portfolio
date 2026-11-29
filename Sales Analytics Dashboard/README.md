@@ -1,87 +1,50 @@
-# Dispatch Intelligence
+# Power BI Sales Dashboard
 
 ## Overview
 
-Dispatch Intelligence is a data analytics and predictive modeling application designed to analyze dispatch operations, identify delivery delays, and forecast future demand.
+An interactive sales analytics dashboard developed using Microsoft Power BI to transform sales data into meaningful business insights.
 
-Built using Python and Flask, the application combines operational analytics, machine learning, and time-series forecasting in an interactive dashboard to help businesses understand dispatch performance and make data-informed decisions.
+The project focuses on data preparation, data modeling, and visualization to help analyze sales performance, identify trends, and support data-driven decision-making.
 
-## Key Features
+## Key Components
 
-### 1. Dispatch Performance Analytics
-- Analysis of order volumes, total quantities, products, distributors, and warehouses.
-- Interactive KPI cards and visualizations.
-- Identification of top-performing products and distributors.
-- Exploration of historical dispatch trends.
+### 1. Data Preparation
+- Data cleaning and transformation using Power Query.
+- Preparation of datasets for analytical reporting.
+- Handling and organizing data for consistent analysis.
 
-### 2. Delivery Delay Analysis
-- Classification of orders into on-time and delayed deliveries.
-- Expected delivery date calculated using a five-day target after order creation.
-- Analysis of delivery delay patterns and historical performance.
-- Identification of extreme delay outliers.
+### 2. Data Modeling
+- Implementation of a star schema data model.
+- Fact and dimension table organization.
+- Establishment of relationships between tables to support analytical queries.
 
-### 3. Predictive Delay Modeling
-- XGBoost-based classification to estimate the probability of late delivery.
-- XGBoost regression to predict expected delay duration.
-- Historical delivery statistics used as supporting references.
-- Prediction interface allowing users to select a warehouse, product, and order quantity.
+### 3. DAX Measures
+- Development of calculated measures using DAX.
+- Aggregation of sales metrics.
+- Use of measures to support dynamic dashboard analysis.
 
-### 4. Demand Forecasting
-- Six-month demand forecasting using Facebook Prophet.
-- Product- and distributor-level forecasting using LightGBM.
-- Historical trend analysis and forecast visualizations.
-- Forecast evaluation using MAE and MAPE.
-
-### 5. Interactive Dashboard and AI Assistant
-- Flask-based web application.
-- Interactive charts and KPI visualizations using Chart.js.
-- Integrated AI assistant for analytical support.
-- Dedicated dashboard sections for operational analytics, delay prediction, and demand forecasting.
+### 4. Interactive Visualizations
+- Sales performance reporting.
+- Exploration of sales trends and patterns.
+- Interactive filtering and data exploration.
 
 ## Technologies Used
 
-| Category | Technologies |
-|---|---|
-| Programming | Python, JavaScript |
-| Backend | Flask |
-| Data Analysis | Pandas, NumPy |
-| Machine Learning | XGBoost, LightGBM |
-| Time-Series Forecasting | Prophet |
-| Visualization | Chart.js |
-| Frontend | HTML, Tailwind CSS |
-| Data Storage | Excel, JSON, Pickle |
-
-## Dataset
-
-The project uses historical dispatch and order data containing information about:
-- Order creation and shipping dates
-- Products and order quantities
-- Distributors
-- Warehouses
-
-The dataset supports operational analysis, delay prediction, and demand forecasting.
-
-## Project Highlights
-
-- Analyzed approximately **338,689 orders** across **4,207 products**, **205 distributors**, and **3 warehouses**.
-- Identified a historical delay rate of approximately **21.09%**.
-- Developed machine learning models for delivery delay classification and duration prediction.
-- Implemented six-month demand forecasting and product/distributor-level forecasts.
-- Integrated analytical models into an interactive Flask dashboard.
-
-## Model Evaluation
-
-The project uses evaluation metrics appropriate to its analytical tasks:
-
-- **MAE:** Measures average prediction error.
-- **MAPE:** Measures forecasting error as a percentage.
-- **Classification metrics:** Used to assess late-delivery prediction performance.
+- Microsoft Power BI
+- Power Query
+- DAX
+- Data Modeling
+- HTML Content
+- Animated Bar Race
+- Deneb Visuals
 
 ## Learning Outcomes
 
-- Applying machine learning to real-world operational analytics.
-- Developing classification and regression models.
-- Building time-series forecasting solutions.
-- Performing feature engineering and model evaluation.
-- Integrating predictive models into a Flask web application.
-- Presenting analytical insights through interactive dashboards.
+- Building analytical data models.
+- Transforming raw data using Power Query.
+- Writing DAX measures for business reporting.
+- Designing interactive dashboards.
+- Translating sales data into actionable business insights.
+- Additional sales performance KPIs.
+- More advanced time-intelligence calculations.
+- Expanded drill-down and comparative analysis.

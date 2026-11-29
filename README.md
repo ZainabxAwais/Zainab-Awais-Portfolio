@@ -7,8 +7,8 @@ Welcome to my project portfolio! I am a fresh graduate strengthening my skills i
 ## Areas of Interest
 - Data Analytics & Business Intelligence
 - Data Visualization & Reporting
-- Machine Learning & Predictive Analytics
 - Workflow Automation
+- Machine Learning & Predictive Analytics
 - Database Management
 
 ## Technical Skills
